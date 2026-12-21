@@ -1,7 +1,6 @@
 # ECL Dashboard
 
-Web version of the Expected Credit Loss dashboard originally built in Excel
-("VaR Dashboard v05.xlsx"). Estimates potential losses and exposure for a
+Web version of the Expected Credit Loss dashboard. Estimates potential losses and exposure for a
 lending portfolio segmented into five risk ratings (A, B, C, C-, D), using
 simulated inputs.
 
